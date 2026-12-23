@@ -1,0 +1,45 @@
+{
+  "name": "Deux chemins critiques",
+  "resources": {},
+  "tasks": [
+    {
+      "id": "A",
+      "name": "Analyse",
+      "duration": 3,
+      "predecessors": [],
+      "resources": {},
+      "delay": 0
+    },
+    {
+      "id": "B",
+      "name": "Backend",
+      "duration": 5,
+      "predecessors": [
+        "A"
+      ],
+      "resources": {},
+      "delay": 0
+    },
+    {
+      "id": "C",
+      "name": "Frontend",
+      "duration": 5,
+      "predecessors": [
+        "A"
+      ],
+      "resources": {},
+      "delay": 0
+    },
+    {
+      "id": "D",
+      "name": "Intégration",
+      "duration": 2,
+      "predecessors": [
+        "B",
+        "C"
+      ],
+      "resources": {},
+      "delay": 0
+    }
+  ]
+}

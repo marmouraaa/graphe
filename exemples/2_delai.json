@@ -1,0 +1,43 @@
+{
+  "name": "Dalle avec séchage",
+  "resources": {},
+  "tasks": [
+    {
+      "id": "A",
+      "name": "Coffrage",
+      "duration": 2,
+      "predecessors": [],
+      "resources": {},
+      "delay": 0
+    },
+    {
+      "id": "B",
+      "name": "Coulage",
+      "duration": 1,
+      "predecessors": [
+        "A"
+      ],
+      "resources": {},
+      "delay": 0
+    },
+    {
+      "id": "C",
+      "name": "Commande matériel",
+      "duration": 4,
+      "predecessors": [],
+      "resources": {},
+      "delay": 0
+    },
+    {
+      "id": "D",
+      "name": "Murs",
+      "duration": 5,
+      "predecessors": [
+        "B",
+        "C"
+      ],
+      "resources": {},
+      "delay": 3
+    }
+  ]
+}

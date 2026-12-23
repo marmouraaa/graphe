@@ -1,0 +1,36 @@
+{
+  "name": "Cycle (doit être refusé)",
+  "resources": {},
+  "tasks": [
+    {
+      "id": "A",
+      "name": "A",
+      "duration": 2,
+      "predecessors": [
+        "C"
+      ],
+      "resources": {},
+      "delay": 0
+    },
+    {
+      "id": "B",
+      "name": "B",
+      "duration": 3,
+      "predecessors": [
+        "A"
+      ],
+      "resources": {},
+      "delay": 0
+    },
+    {
+      "id": "C",
+      "name": "C",
+      "duration": 1,
+      "predecessors": [
+        "B"
+      ],
+      "resources": {},
+      "delay": 0
+    }
+  ]
+}

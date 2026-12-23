@@ -1,0 +1,66 @@
+{
+  "name": "Construction d'une maison",
+  "resources": {},
+  "tasks": [
+    {
+      "id": "A",
+      "name": "Fondations",
+      "duration": 4,
+      "predecessors": [],
+      "resources": {},
+      "delay": 0
+    },
+    {
+      "id": "B",
+      "name": "Murs",
+      "duration": 6,
+      "predecessors": [
+        "A"
+      ],
+      "resources": {},
+      "delay": 0
+    },
+    {
+      "id": "C",
+      "name": "Toiture",
+      "duration": 3,
+      "predecessors": [
+        "B"
+      ],
+      "resources": {},
+      "delay": 0
+    },
+    {
+      "id": "D",
+      "name": "Plomberie",
+      "duration": 5,
+      "predecessors": [
+        "B"
+      ],
+      "resources": {},
+      "delay": 0
+    },
+    {
+      "id": "E",
+      "name": "Électricité",
+      "duration": 4,
+      "predecessors": [
+        "B"
+      ],
+      "resources": {},
+      "delay": 0
+    },
+    {
+      "id": "F",
+      "name": "Finitions",
+      "duration": 2,
+      "predecessors": [
+        "C",
+        "D",
+        "E"
+      ],
+      "resources": {},
+      "delay": 0
+    }
+  ]
+}

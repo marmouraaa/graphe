@@ -1,0 +1,64 @@
+{
+  "name": "Contraintes cumulatives",
+  "resources": {
+    "Dev": 2
+  },
+  "tasks": [
+    {
+      "id": "A",
+      "name": "Base de données",
+      "duration": 3,
+      "predecessors": [],
+      "resources": {
+        "Dev": 1
+      },
+      "delay": 0
+    },
+    {
+      "id": "B",
+      "name": "API",
+      "duration": 4,
+      "predecessors": [],
+      "resources": {
+        "Dev": 2
+      },
+      "delay": 0
+    },
+    {
+      "id": "C",
+      "name": "Maquettes",
+      "duration": 2,
+      "predecessors": [],
+      "resources": {
+        "Dev": 1
+      },
+      "delay": 0
+    },
+    {
+      "id": "D",
+      "name": "Interface",
+      "duration": 3,
+      "predecessors": [
+        "C"
+      ],
+      "resources": {
+        "Dev": 1
+      },
+      "delay": 0
+    },
+    {
+      "id": "E",
+      "name": "Tests",
+      "duration": 2,
+      "predecessors": [
+        "A",
+        "B",
+        "D"
+      ],
+      "resources": {
+        "Dev": 1
+      },
+      "delay": 0
+    }
+  ]
+}
